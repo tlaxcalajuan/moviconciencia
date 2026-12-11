@@ -1,0 +1,21 @@
+/*
+  App.css — layout responsivo para la cuadrícula del hero.
+  El resto del diseño vive en index.css.
+*/
+
+/* Hero: en escritorio, dos columnas */
+@media (min-width: 1024px) {
+  .hero-two-col {
+    grid-template-columns: 1fr 420px !important;
+  }
+  .hero-float-cards {
+    max-width: 380px;
+  }
+}
+
+/* Tarjetas flotantes del hero: en escritorio, apiladas con leve rotación */
+@media (min-width: 1024px) {
+  .hero-float-card:nth-child(2) {
+    transform: translateX(16px);
+  }
+}

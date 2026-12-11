@@ -1,0 +1,76 @@
+[
+  {
+    "id": "pension-alimenticia",
+    "titulo": "Pedir pensión para mis hijos",
+    "categoria": "familia",
+    "icono": "baby",
+    "ambito": "veracruz",
+    "resumen": "Exige que el otro padre o madre aporte dinero para los gastos de tus hijos.",
+    "paraQueSirve": "BORRADOR — validar con la abogada antes de publicar. Sirve para que un juez obligue al padre o a la madre que no vive con los hijos a pagar una cantidad mensual para su alimentación, ropa, educación y salud.",
+    "documentos": [
+      "BORRADOR — Acta de nacimiento de cada hijo",
+      "BORRADOR — Tu identificación oficial (INE o pasaporte)",
+      "BORRADOR — Comprobante de domicilio reciente",
+      "BORRADOR — Si los tienes: recibos de gastos escolares o médicos"
+    ],
+    "pasos": [
+      { "titulo": "Acude al Juzgado de Familia", "texto": "BORRADOR — Ve al Juzgado de lo Familiar más cercano o pide orientación aquí primero." },
+      { "titulo": "Presenta tu solicitud", "texto": "BORRADOR — Entrega los documentos y llena el escrito de demanda (te podemos ayudar a prepararlo)." },
+      { "titulo": "Se notifica al otro padre o madre", "texto": "BORRADOR — El juzgado avisa a la otra parte de la demanda." },
+      { "titulo": "Audiencia", "texto": "BORRADOR — Ambas partes acuden a una audiencia para llegar a un acuerdo o para que el juez decida." },
+      { "titulo": "El juez emite su resolución", "texto": "BORRADOR — Si se aprueba, la otra parte queda obligada a pagar desde la fecha que indique el juez." }
+    ],
+    "donde": "BORRADOR — Juzgado de lo Familiar del Poder Judicial de Veracruz en Orizaba. [Agregar dirección exacta]",
+    "costoTiempo": "BORRADOR — El trámite puede ser gratuito si se acude al sistema DIF o a la Defensoría Pública. El tiempo varía: de 1 a varios meses. [Validar con la abogada]",
+    "enlaceOficial": "",
+    "revisado": "BORRADOR-2025"
+  },
+  {
+    "id": "medidas-de-proteccion",
+    "titulo": "Protegerme de alguien violento",
+    "categoria": "violencia",
+    "icono": "shield",
+    "ambito": "veracruz",
+    "resumen": "Pide al juez que prohíba a una persona acercarse a ti o a tus hijos.",
+    "paraQueSirve": "BORRADOR — validar con la abogada antes de publicar. Las medidas de protección son órdenes judiciales que impiden a tu agresor acercarse a ti, llamarte o contactarte. Se pueden pedir de urgencia.",
+    "documentos": [
+      "BORRADOR — Tu identificación oficial",
+      "BORRADOR — Denuncia previa ante la Fiscalía (si ya la tienes; si no, te orientamos)",
+      "BORRADOR — Cualquier evidencia: fotos, mensajes, testigos"
+    ],
+    "pasos": [
+      { "titulo": "Llama al 911 si estás en peligro ahora", "texto": "Tu seguridad primero. Llama al 911 o a la Línea Mujer [agregar número]." },
+      { "titulo": "Denuncia en la Fiscalía", "texto": "BORRADOR — Acude a la Fiscalía Especializada en Delitos de Violencia contra la Mujer o pide orientación aquí." },
+      { "titulo": "Solicita medidas de protección", "texto": "BORRADOR — La Fiscalía o el juzgado pueden emitir una orden de protección de manera inmediata." },
+      { "titulo": "Seguimiento", "texto": "BORRADOR — Es importante dar seguimiento al caso. Te acompañamos en cada paso." }
+    ],
+    "donde": "BORRADOR — Fiscalía General del Estado de Veracruz, delegación Orizaba. [Agregar dirección y horarios]",
+    "costoTiempo": "BORRADOR — Gratuito. Las medidas de emergencia se pueden emitir en 24 horas. [Validar con la abogada]",
+    "enlaceOficial": "",
+    "revisado": "BORRADOR-2025"
+  },
+  {
+    "id": "correccion-acta",
+    "titulo": "Corregir mi acta de nacimiento",
+    "categoria": "documentos",
+    "icono": "file-pen",
+    "ambito": "veracruz",
+    "resumen": "Arregla errores de nombre, fecha o datos en tu acta de nacimiento.",
+    "paraQueSirve": "BORRADOR — validar con la abogada antes de publicar. Si tu acta tiene un error en el nombre, apellido, fecha o lugar de nacimiento, puedes pedir que se corrija ante el Registro Civil o ante un juzgado.",
+    "documentos": [
+      "BORRADOR — Acta de nacimiento original con el error",
+      "BORRADOR — Identificación oficial",
+      "BORRADOR — Documentos que prueben el dato correcto (cartilla de vacunación, CURP, constancias escolares)"
+    ],
+    "pasos": [
+      { "titulo": "Identifica el tipo de error", "texto": "BORRADOR — Errores pequeños (una letra) se corrigen en el Registro Civil. Errores grandes necesitan un juicio." },
+      { "titulo": "Acude al Registro Civil", "texto": "BORRADOR — Ve con tus documentos al Registro Civil donde se expidió el acta." },
+      { "titulo": "Llena la solicitud", "texto": "BORRADOR — Pide la forma de corrección de acta y entrégala con tus documentos." },
+      { "titulo": "Espera la resolución", "texto": "BORRADOR — El tiempo depende del tipo de corrección. Te avisarán cuándo recoger el acta corregida." }
+    ],
+    "donde": "BORRADOR — Registro Civil de Orizaba, Veracruz. [Agregar dirección y horarios]",
+    "costoTiempo": "BORRADOR — Puede tener un costo de expedición. El tiempo varía de días a semanas. [Validar con la abogada]",
+    "enlaceOficial": "https://www.veracruz.gob.mx/registro-civil/",
+    "revisado": "BORRADOR-2025"
+  }
+]
